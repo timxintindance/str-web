@@ -15,10 +15,10 @@
   * 7 行標準 LINE 預約代碼自動組裝與一鍵跳轉官方 LINE。
 * `data/masters_profile.json`：全體按摩師傅資料庫。
   * 記錄師傅 ID、姓名、服務分區（`regions`）、身高、體重、年齡、專長、個人簡介、評分、標籤與相片路徑。
-  * 目前前台正式上架 **34 位師傅**（台北 22 位、台中 9 位、高雄 3 位）。
+  * 目前前台正式上架 **33 位師傅**（台北/桃園 22 位、台中 8 位、高雄 3 位）。
 * `static/masters/`：師傅個人寫真照目錄。
-  * `taipei/`：台北/桃園師傅照片（含 UN、Wayne、KD、NC、KE 等）。
-  * `taichung/`：台中師傅照片（A、ACE、AK、J、L、LG、N、VT、LC）。
+  * `taipei/`：台北/桃園師傅照片（含 UN、Wayne、KD、KE、RN 等）。
+  * `taichung/`：台中師傅照片（A、ACE、AK、J、L、N、VT、LC）。
   * `kaohsiung/`：高雄師傅照片（Cheng、Q、Z）。
 * `static/environment/`：西門旗艦會館環境實景寫真（`env1.jpg` ~ `env4.jpg`）。
 * `CNAME`：網域綁定設定檔（指向 `str.ohbaspa.com.tw`）。
@@ -29,6 +29,22 @@
 ---
 
 ## 工作進度日誌（最新進度置頂）
+
+### [2026-12-04 09:51] · 完全依男客雲端名單同步：移除 NC / LG，補上架桃園師傅 RN
+* **執行 Agent**：T3 Code / Antigravity
+* **本次改動內容**：
+  1. 依 `I:\我的雲端硬碟\客戶端\男客` 與 `I:\我的雲端硬碟\後台端\男客` 最新同步結果，移除未在雲端名單中的師傅：刪除台北 `NC`（`tp_nc`、`static/masters/taipei/NC.jpg`）與台中 `LG`（`tc_lg`、`static/masters/taichung/LG.jpg`）。
+  2. 補上架桃園師傅「RN」：從 `I:\我的雲端硬碟\客戶端\男客\桃園師傅\RN_182_80_32.jpg` 匯入相片至 `static/masters/taipei/RN.jpg`，並於 `data/masters_profile.json` 新增 `tp_rn`（身高 182cm / 體重 80kg / 年齡 32 歲 / 台北/桃園專區 / 評分 9.9）。
+  3. 前台總師傅數更新為 33 位（台北/桃園 22 位、台中 8 位、高雄 3 位），與雲端完全一致。
+* **異動檔案**：
+  - `static/masters/taipei/NC.jpg` (刪除)
+  - `static/masters/taichung/LG.jpg` (刪除)
+  - `static/masters/taipei/RN.jpg` (新增)
+  - `data/masters_profile.json` (修改)
+  - `PROGRESS.md` (更新)
+* **當前狀態與下一步待辦（Next Steps）**：
+  - 官網師傅名單與相片已與雲端完全同步（共 33 位師傅）。
+  - **待辦事項**：師傅「FR (Frank / FR)」在內部排班系統已將分區改為「高雄」，目前因尚未取得相片未在前台公開；待使用者提供照片與相關體態數據後，即可在 `data/masters_profile.json` 與前台新增上架至高雄專區。
 
 ### [2026-12-04 09:18] · 核對男客雲端名單，保留 NC / LG 並補上架台中師傅 LC
 * **執行 Agent**：T3 Code / Antigravity
