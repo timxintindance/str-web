@@ -1,10 +1,9 @@
 [
   {
-    "id": "tp_ae",
+    "id": "ty_ae",
     "name": "AE",
-    "region": "台北/桃園",
+    "region": "桃園",
     "regions": [
-      "台北",
       "桃園"
     ],
     "height": 175,
@@ -21,16 +20,15 @@
     "rating": 9.9,
     "review_count": 50,
     "photos": [
-      "static/masters/taipei/AE.jpg"
+      "static/masters/taoyuan/AE.jpg"
     ]
   },
   {
     "id": "tp_allen",
     "name": "Allen",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 174,
     "weight": 70,
@@ -50,11 +48,10 @@
     ]
   },
   {
-    "id": "tp_cr",
+    "id": "ty_cr",
     "name": "CR",
-    "region": "台北/桃園",
+    "region": "桃園",
     "regions": [
-      "台北",
       "桃園"
     ],
     "height": 179,
@@ -71,16 +68,15 @@
     "rating": 9.9,
     "review_count": 48,
     "photos": [
-      "static/masters/taipei/CR.JPG"
+      "static/masters/taoyuan/CR.JPG"
     ]
   },
   {
     "id": "tp_cv",
     "name": "CV",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 184,
     "weight": 81,
@@ -102,10 +98,9 @@
   {
     "id": "tp_et",
     "name": "ET",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 174,
     "weight": 66,
@@ -127,10 +122,9 @@
   {
     "id": "tp_j",
     "name": "J",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 174,
     "weight": 61,
@@ -151,10 +145,9 @@
   {
     "id": "tp_jay",
     "name": "Jay",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 175,
     "weight": 73,
@@ -176,10 +169,9 @@
   {
     "id": "tp_ki",
     "name": "KI",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 178,
     "weight": 78,
@@ -201,10 +193,9 @@
   {
     "id": "tp_kn",
     "name": "KN",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 174,
     "weight": 66,
@@ -226,10 +217,9 @@
   {
     "id": "tp_ln",
     "name": "LN",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 177,
     "weight": 62,
@@ -251,10 +241,9 @@
   {
     "id": "tp_lt",
     "name": "LT",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 180,
     "weight": 77,
@@ -276,10 +265,9 @@
   {
     "id": "tp_nick",
     "name": "Nick",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 177,
     "weight": 70,
@@ -301,10 +289,9 @@
   {
     "id": "tp_p",
     "name": "P",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 178,
     "weight": 70,
@@ -323,11 +310,10 @@
     ]
   },
   {
-    "id": "tp_pa",
+    "id": "ty_pa",
     "name": "PA",
-    "region": "台北/桃園",
+    "region": "桃園",
     "regions": [
-      "台北",
       "桃園"
     ],
     "height": 168,
@@ -344,16 +330,15 @@
     "rating": 9.9,
     "review_count": 32,
     "photos": [
-      "static/masters/taipei/PA.jpeg"
+      "static/masters/taoyuan/PA.jpeg"
     ]
   },
   {
     "id": "tp_ra",
     "name": "RA",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 175,
     "weight": 63,
@@ -375,10 +360,9 @@
   {
     "id": "tp_t",
     "name": "T",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 178,
     "weight": 76,
@@ -400,10 +384,9 @@
   {
     "id": "tp_wilson",
     "name": "Wilson",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 179,
     "weight": 73,
@@ -683,10 +666,9 @@
   {
     "id": "tp_un",
     "name": "UN",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 184,
     "weight": 87,
@@ -708,10 +690,9 @@
   {
     "id": "tp_wayne",
     "name": "Wayne",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 177,
     "weight": 68,
@@ -733,10 +714,9 @@
   {
     "id": "tp_kd",
     "name": "KD",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 174,
     "weight": 68,
@@ -758,10 +738,9 @@
   {
     "id": "tp_ke",
     "name": "KE",
-    "region": "台北/桃園",
+    "region": "台北",
     "regions": [
-      "台北",
-      "桃園"
+      "台北"
     ],
     "height": 177,
     "weight": 70,
@@ -781,11 +760,10 @@
     ]
   },
   {
-    "id": "tp_rn",
+    "id": "ty_rn",
     "name": "RN",
-    "region": "台北/桃園",
+    "region": "桃園",
     "regions": [
-      "台北",
       "桃園"
     ],
     "height": 182,
@@ -802,7 +780,7 @@
     "rating": 9.9,
     "review_count": 36,
     "photos": [
-      "static/masters/taipei/RN.jpg"
+      "static/masters/taoyuan/RN.jpg"
     ]
   }
 ]

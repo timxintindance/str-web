@@ -15,11 +15,12 @@
   * 7 行標準 LINE 預約代碼自動組裝與一鍵跳轉官方 LINE。
 * `data/masters_profile.json`：全體按摩師傅資料庫。
   * 記錄師傅 ID、姓名、服務分區（`regions`）、身高、體重、年齡、專長、個人簡介、評分、標籤與相片路徑。
-  * 目前前台正式上架 **33 位師傅**（台北/桃園 22 位、台中 8 位、高雄 3 位）。
+  * 目前前台正式上架 **33 位師傅**（台北 18 位、桃園 4 位、台中 8 位、高雄 3 位）。
 * `static/masters/`：師傅個人寫真照目錄。
-  * `taipei/`：台北/桃園師傅照片（含 UN、Wayne、KD、KE、RN 等）。
-  * `taichung/`：台中師傅照片（A、ACE、AK、J、L、N、VT、LC）。
-  * `kaohsiung/`：高雄師傅照片（Cheng、Q、Z）。
+  * `taipei/`：台北師傅照片（共 18 位，含 UN、Wayne、KD、KE 等）。
+  * `taoyuan/`：桃園師傅照片（AE、CR、PA、RN 共 4 位）。
+  * `taichung/`：台中師傅照片（A、ACE、AK、J、L、N、VT、LC 共 8 位）。
+  * `kaohsiung/`：高雄師傅照片（Cheng、Q、Z 共 3 位）。
 * `static/environment/`：西門旗艦會館環境實景寫真（`env1.jpg` ~ `env4.jpg`）。
 * `CNAME`：網域綁定設定檔（指向 `str.ohbaspa.com.tw`）。
 * `robots.txt` & `sitemap.xml`：搜尋引擎最佳化（SEO）與爬蟲指引。
@@ -29,6 +30,21 @@
 ---
 
 ## 工作進度日誌（最新進度置頂）
+
+### [2026-12-04 09:54] · 依雲端資料夾結構拆分「台北」與「桃園」分區
+* **執行 Agent**：T3 Code / Antigravity
+* **本次改動內容**：
+  1. 依雲端 `台北師傅` 與 `桃園師傅` 分類，將官網地區切換頁籤由原本合併的「台北/桃園」拆分為獨立的「台北」與「桃園」按鈕（`index.html`），並同步更新頁尾服務區域文字。
+  2. 將桃園 4 位師傅（`AE`、`CR`、`PA`、`RN`）相片由 `static/masters/taipei/` 移至 `static/masters/taoyuan/`。
+  3. 更新 `data/masters_profile.json`：18 位台北師傅改為 `region: "台北"`、`regions: ["台北"]`；4 位桃園師傅改為 `id: "ty_..."`、`region: "桃園"`、`regions: ["桃園"]` 並指向 `static/masters/taoyuan/` 路徑。
+* **異動檔案**：
+  - `index.html` (修改)
+  - `data/masters_profile.json` (修改)
+  - `static/masters/taoyuan/AE.jpg`, `CR.JPG`, `PA.jpeg`, `RN.jpg` (由 `taipei/` 搬移)
+  - `PROGRESS.md` (更新)
+* **當前狀態與下一步待辦（Next Steps）**：
+  - 官網分區與名單已完全比照雲端四區分類（台北 18、桃園 4、台中 8、高雄 3，共 33 位）。
+  - **待辦事項**：師傅「FR (Frank / FR)」在內部排班系統已將分區改為「高雄」，目前因尚未取得相片未在前台公開；待使用者提供照片與相關體態數據後，即可在 `data/masters_profile.json` 與前台新增上架至高雄專區。
 
 ### [2026-12-04 09:53] · 官網右上角新增「LINE諮詢」按鈕
 * **執行 Agent**：T3 Code / Antigravity
