@@ -31,6 +31,19 @@
 
 ## 工作進度日誌（最新進度置頂）
 
+### [2026-12-04 20:07] · 更換台北師傅「P」照片並補上年齡 28 歲
+* **執行 Agent**：T3 Code / Antigravity
+* **本次改動內容**：
+  1. 依使用者提供之新照片，替換台北師傅「P」之寫真檔案 `static/masters/taipei/P.jpg`（圖片標示 `178/70/28`）。
+  2. 同步於 `data/masters_profile.json` 補上 `tp_p` 的 `"age": 28` 欄位。
+* **異動檔案**：
+  - `static/masters/taipei/P.jpg` (替換)
+  - `data/masters_profile.json` (修改)
+  - `PROGRESS.md` (更新)
+* **當前狀態與下一步待辦（Next Steps）**：
+  - 台北師傅「P」照片與資料已更新並上線。
+  - **待辦事項**：師傅「FR (Frank / FR)」在內部排班系統已將分區改為「高雄」，目前因尚未取得相片未在前台公開；待使用者提供照片與相關體態數據後，即可在 `data/masters_profile.json` 與前台新增上架至高雄專區。
+
 ### [2026-12-04 09:54] · 依雲端資料夾結構拆分「台北」與「桃園」分區
 * **執行 Agent**：T3 Code / Antigravity
 * **本次改動內容**：
