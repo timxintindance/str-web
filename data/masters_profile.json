@@ -610,6 +610,30 @@
     ]
   },
   {
+    "id": "tc_lc",
+    "name": "LC",
+    "region": "台中",
+    "regions": [
+      "台中"
+    ],
+    "height": 169,
+    "weight": 65,
+    "age": 21,
+    "specialty": "台中外出專精 / 運動深層指油壓",
+    "bio": "LC 師傅具備紮實運動背景，年輕有活力、體態勻稱結實，手法剛柔並濟，擅長深層筋膜放鬆與經絡舒緩調理。",
+    "tags": [
+      "台中推薦",
+      "體育生",
+      "深層指壓",
+      "溫熱油壓"
+    ],
+    "rating": 9.9,
+    "review_count": 35,
+    "photos": [
+      "static/masters/taichung/LC.jpg"
+    ]
+  },
+  {
     "id": "kh_cheng",
     "name": "Cheng",
     "region": "高雄",
