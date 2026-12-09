@@ -1,194 +1,28 @@
 [
   {
-    "id": "ty_ae",
-    "name": "AE",
-    "region": "桃園",
-    "regions": [
-      "桃園"
-    ],
-    "height": 175,
-    "weight": 65,
-    "age": 32,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "AE 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 50,
-    "photos": [
-      "static/masters/taoyuan/AE.jpg"
-    ]
-  },
-  {
-    "id": "tp_allen",
-    "name": "Allen",
-    "region": "台北",
-    "regions": [
-      "台北"
-    ],
-    "height": 174,
-    "weight": 70,
-    "age": 29,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "Allen 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 42,
-    "photos": [
-      "static/masters/taipei/Allen.jpeg"
-    ]
-  },
-  {
-    "id": "ty_cr",
-    "name": "CR",
-    "region": "桃園",
-    "regions": [
-      "桃園"
-    ],
-    "height": 179,
-    "weight": 77,
-    "age": 26,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "CR 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 48,
-    "photos": [
-      "static/masters/taoyuan/CR.JPG"
-    ]
-  },
-  {
-    "id": "tp_cv",
-    "name": "CV",
+    "id": "tp_un",
+    "name": "UN",
     "region": "台北",
     "regions": [
       "台北"
     ],
     "height": 184,
-    "weight": 81,
-    "age": 26,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "CV 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "weight": 87,
+    "age": 27,
+    "specialty": "體育生專精 / 壯碩精壯指油壓",
+    "bio": "UN 師傅身材高大厚實，體態極佳，擅長深層筋膜撥筋與經絡穴位放鬆，手法剛柔並濟、自在沉穩。",
     "tags": [
       "體育生",
+      "壯碩身材",
       "深層指壓",
-      "溫熱油壓",
-      "手法到位"
+      "同志友善"
     ],
     "rating": 9.9,
-    "review_count": 39,
+    "review_count": 38,
     "photos": [
-      "static/masters/taipei/CV.JPG"
-    ]
-  },
-  {
-    "id": "tp_et",
-    "name": "ET",
-    "region": "台北",
-    "regions": [
-      "台北"
+      "static/masters/taipei/UN.png"
     ],
-    "height": 174,
-    "weight": 66,
-    "age": 26,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "ET 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 50,
-    "photos": [
-      "static/masters/taipei/ET.jpeg"
-    ]
-  },
-  {
-    "id": "tp_j",
-    "name": "J",
-    "region": "台北",
-    "regions": [
-      "台北"
-    ],
-    "height": 174,
-    "weight": 61,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "J 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 52,
-    "photos": [
-      "static/masters/taipei/J.jpeg"
-    ]
-  },
-  {
-    "id": "tp_jay",
-    "name": "Jay",
-    "region": "台北",
-    "regions": [
-      "台北"
-    ],
-    "height": 175,
-    "weight": 73,
-    "age": 29,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "Jay 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 43,
-    "photos": [
-      "static/masters/taipei/Jay.jpg"
-    ]
-  },
-  {
-    "id": "tp_ki",
-    "name": "KI",
-    "region": "台北",
-    "regions": [
-      "台北"
-    ],
-    "height": 178,
-    "weight": 78,
-    "age": 22,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "KI 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 37,
-    "photos": [
-      "static/masters/taipei/KI.jpg"
-    ]
+    "popularity_score": 18.5
   },
   {
     "id": "tp_kn",
@@ -212,20 +46,21 @@
     "review_count": 47,
     "photos": [
       "static/masters/taipei/KN.JPG"
-    ]
+    ],
+    "popularity_score": 6.0
   },
   {
-    "id": "tp_ln",
-    "name": "LN",
+    "id": "tp_ki",
+    "name": "KI",
     "region": "台北",
     "regions": [
       "台北"
     ],
-    "height": 177,
-    "weight": 62,
-    "age": 26,
+    "height": 178,
+    "weight": 78,
+    "age": 22,
     "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "LN 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "bio": "KI 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
     "tags": [
       "體育生",
       "深層指壓",
@@ -233,10 +68,36 @@
       "手法到位"
     ],
     "rating": 9.9,
-    "review_count": 50,
+    "review_count": 37,
     "photos": [
-      "static/masters/taipei/LN.jpeg"
-    ]
+      "static/masters/taipei/KI.jpg"
+    ],
+    "popularity_score": 5.0
+  },
+  {
+    "id": "tp_allen",
+    "name": "Allen",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 174,
+    "weight": 70,
+    "age": 29,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "Allen 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 42,
+    "photos": [
+      "static/masters/taipei/Allen.jpeg"
+    ],
+    "popularity_score": 3.5
   },
   {
     "id": "tp_lt",
@@ -260,127 +121,8 @@
     "review_count": 54,
     "photos": [
       "static/masters/taipei/LT.jpeg"
-    ]
-  },
-  {
-    "id": "tp_nick",
-    "name": "Nick",
-    "region": "台北",
-    "regions": [
-      "台北"
     ],
-    "height": 177,
-    "weight": 70,
-    "age": 27,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "Nick 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 52,
-    "photos": [
-      "static/masters/taipei/Nick.jpeg"
-    ]
-  },
-  {
-    "id": "tp_p",
-    "name": "P",
-    "region": "台北",
-    "regions": [
-      "台北"
-    ],
-    "height": 178,
-    "weight": 70,
-    "age": 28,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "P 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 35,
-    "photos": [
-      "static/masters/taipei/P.jpg"
-    ]
-  },
-  {
-    "id": "ty_pa",
-    "name": "PA",
-    "region": "桃園",
-    "regions": [
-      "桃園"
-    ],
-    "height": 168,
-    "weight": 68,
-    "age": 26,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "PA 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 32,
-    "photos": [
-      "static/masters/taoyuan/PA.jpeg"
-    ]
-  },
-  {
-    "id": "tp_ra",
-    "name": "RA",
-    "region": "台北",
-    "regions": [
-      "台北"
-    ],
-    "height": 175,
-    "weight": 63,
-    "age": 28,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "RA 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 30,
-    "photos": [
-      "static/masters/taipei/RA.jpeg"
-    ]
-  },
-  {
-    "id": "tp_t",
-    "name": "T",
-    "region": "台北",
-    "regions": [
-      "台北"
-    ],
-    "height": 178,
-    "weight": 76,
-    "age": 21,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "T 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 31,
-    "photos": [
-      "static/masters/taipei/T.jpeg"
-    ]
+    "popularity_score": 3.0
   },
   {
     "id": "tp_wilson",
@@ -404,313 +146,157 @@
     "review_count": 35,
     "photos": [
       "static/masters/taipei/Wilson.JPG"
-    ]
+    ],
+    "popularity_score": 3.0
   },
   {
-    "id": "tc_a",
-    "name": "A",
-    "region": "台中",
-    "regions": [
-      "台中"
-    ],
-    "height": 178,
-    "weight": 83,
-    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
-    "bio": "A 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
-    "tags": [
-      "台中推薦",
-      "精壯體魄",
-      "肌肉伸展",
-      "細心沉穩"
-    ],
-    "rating": 9.9,
-    "review_count": 36,
-    "photos": [
-      "static/masters/taichung/A.jpeg"
-    ]
-  },
-  {
-    "id": "tc_ace",
-    "name": "ACE",
-    "region": "台中",
-    "regions": [
-      "台中"
-    ],
-    "height": 176,
-    "weight": 73,
-    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
-    "bio": "ACE 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
-    "tags": [
-      "台中推薦",
-      "精壯體魄",
-      "肌肉伸展",
-      "細心沉穩"
-    ],
-    "rating": 9.9,
-    "review_count": 45,
-    "photos": [
-      "static/masters/taichung/ACE.JPG"
-    ]
-  },
-  {
-    "id": "tc_ak",
-    "name": "AK",
-    "region": "台中",
-    "regions": [
-      "台中"
-    ],
-    "height": 183,
-    "weight": 80,
-    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
-    "bio": "AK 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
-    "tags": [
-      "台中推薦",
-      "精壯體魄",
-      "肌肉伸展",
-      "細心沉穩"
-    ],
-    "rating": 9.9,
-    "review_count": 51,
-    "photos": [
-      "static/masters/taichung/AK.jpeg"
-    ]
-  },
-  {
-    "id": "tc_j",
-    "name": "J (台中)",
-    "region": "台中",
-    "regions": [
-      "台中"
-    ],
-    "height": 174,
-    "weight": 61,
-    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
-    "bio": "J 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
-    "tags": [
-      "台中推薦",
-      "精壯體魄",
-      "肌肉伸展",
-      "細心沉穩"
-    ],
-    "rating": 9.9,
-    "review_count": 34,
-    "photos": [
-      "static/masters/taichung/J.jpeg"
-    ]
-  },
-  {
-    "id": "tc_l",
-    "name": "L",
-    "region": "台中",
-    "regions": [
-      "台中"
-    ],
-    "height": 185,
-    "weight": 75,
-    "age": 35,
-    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
-    "bio": "L 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
-    "tags": [
-      "台中推薦",
-      "精壯體魄",
-      "肌肉伸展",
-      "細心沉穩"
-    ],
-    "rating": 9.9,
-    "review_count": 50,
-    "photos": [
-      "static/masters/taichung/L.jpeg"
-    ]
-  },
-  {
-    "id": "tc_n",
-    "name": "N",
-    "region": "台中",
-    "regions": [
-      "台中"
-    ],
-    "height": 176,
-    "weight": 79,
-    "age": 30,
-    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
-    "bio": "N 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
-    "tags": [
-      "台中推薦",
-      "精壯體魄",
-      "肌肉伸展",
-      "細心沉穩"
-    ],
-    "rating": 9.9,
-    "review_count": 37,
-    "photos": [
-      "static/masters/taichung/N.jpeg"
-    ]
-  },
-  {
-    "id": "tc_vt",
-    "name": "VT",
-    "region": "台中",
-    "regions": [
-      "台中"
-    ],
-    "height": 176,
-    "weight": 65,
-    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
-    "bio": "VT 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
-    "tags": [
-      "台中推薦",
-      "精壯體魄",
-      "肌肉伸展",
-      "細心沉穩"
-    ],
-    "rating": 9.9,
-    "review_count": 47,
-    "photos": [
-      "static/masters/taichung/VT.JPG"
-    ]
-  },
-  {
-    "id": "tc_lc",
-    "name": "LC",
-    "region": "台中",
-    "regions": [
-      "台中"
-    ],
-    "height": 169,
-    "weight": 65,
-    "age": 21,
-    "specialty": "台中外出專精 / 運動深層指油壓",
-    "bio": "LC 師傅具備紮實運動背景，年輕有活力、體態勻稱結實，手法剛柔並濟，擅長深層筋膜放鬆與經絡舒緩調理。",
-    "tags": [
-      "台中推薦",
-      "體育生",
-      "深層指壓",
-      "溫熱油壓"
-    ],
-    "rating": 9.9,
-    "review_count": 35,
-    "photos": [
-      "static/masters/taichung/LC.jpg"
-    ]
-  },
-  {
-    "id": "kh_cheng",
-    "name": "Cheng",
-    "region": "高雄",
-    "regions": [
-      "高雄"
-    ],
-    "height": 180,
-    "weight": 80,
-    "specialty": "南部核心陣容 / 深沉力道指油壓",
-    "bio": "Cheng 師傅為高雄熱門指名，體格陽光精實，力道穿透感極佳，深受重力道愛好者讚譽。",
-    "tags": [
-      "高雄首選",
-      "力道深沉",
-      "專業指油壓",
-      "滿分服務"
-    ],
-    "rating": 10.0,
-    "review_count": 47,
-    "photos": [
-      "static/masters/kaohsiung/Cheng.JPG"
-    ]
-  },
-  {
-    "id": "kh_q",
-    "name": "Q",
-    "region": "高雄",
-    "regions": [
-      "高雄"
-    ],
-    "height": 185,
-    "weight": 78,
-    "age": 24,
-    "specialty": "南部核心陣容 / 深沉力道指油壓",
-    "bio": "Q 師傅為高雄熱門指名，體格陽光精實，力道穿透感極佳，深受重力道愛好者讚譽。",
-    "tags": [
-      "高雄首選",
-      "力道深沉",
-      "專業指油壓",
-      "滿分服務"
-    ],
-    "rating": 10.0,
-    "review_count": 50,
-    "photos": [
-      "static/masters/kaohsiung/Q.JPG"
-    ]
-  },
-  {
-    "id": "kh_z",
-    "name": "Z",
-    "region": "高雄",
-    "regions": [
-      "高雄"
-    ],
-    "height": 179,
-    "weight": 78,
-    "age": 32,
-    "specialty": "南部核心陣容 / 深沉力道指油壓",
-    "bio": "Z 師傅為高雄熱門指名，體格陽光精實，力道穿透感極佳，深受重力道愛好者讚譽。",
-    "tags": [
-      "高雄首選",
-      "力道深沉",
-      "專業指油壓",
-      "滿分服務"
-    ],
-    "rating": 10.0,
-    "review_count": 46,
-    "photos": [
-      "static/masters/kaohsiung/Z.JPG"
-    ]
-  },
-  {
-    "id": "tp_un",
-    "name": "UN",
-    "region": "台北",
-    "regions": [
-      "台北"
-    ],
-    "height": 184,
-    "weight": 87,
-    "age": 27,
-    "specialty": "體育生專精 / 壯碩精壯指油壓",
-    "bio": "UN 師傅身材高大厚實，體態極佳，擅長深層筋膜撥筋與經絡穴位放鬆，手法剛柔並濟、自在沉穩。",
-    "tags": [
-      "體育生",
-      "壯碩身材",
-      "深層指壓",
-      "同志友善"
-    ],
-    "rating": 9.9,
-    "review_count": 38,
-    "photos": [
-      "static/masters/taipei/UN.png"
-    ]
-  },
-  {
-    "id": "tp_wayne",
-    "name": "Wayne",
+    "id": "tp_ln",
+    "name": "LN",
     "region": "台北",
     "regions": [
       "台北"
     ],
     "height": 177,
-    "weight": 68,
-    "age": 21,
-    "specialty": "體育生專精 / 陽光肌肉線條指油壓",
-    "bio": "Wayne 師傅年輕有活力，具備清晰精緻腹肌線條，手法細膩到位，熱忱親切。",
+    "weight": 62,
+    "age": 26,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "LN 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
     "tags": [
       "體育生",
-      "陽光帥氣",
-      "腹肌線條",
-      "深層指壓"
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
     ],
     "rating": 9.9,
-    "review_count": 32,
+    "review_count": 50,
     "photos": [
-      "static/masters/taipei/Wayne.jpg"
-    ]
+      "static/masters/taipei/LN.jpeg"
+    ],
+    "popularity_score": 2.0
+  },
+  {
+    "id": "tp_ra",
+    "name": "RA",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 175,
+    "weight": 63,
+    "age": 28,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "RA 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 30,
+    "photos": [
+      "static/masters/taipei/RA.jpeg"
+    ],
+    "popularity_score": 2.0
+  },
+  {
+    "id": "tp_cv",
+    "name": "CV",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 184,
+    "weight": 81,
+    "age": 26,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "CV 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 39,
+    "photos": [
+      "static/masters/taipei/CV.JPG"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tp_et",
+    "name": "ET",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 174,
+    "weight": 66,
+    "age": 26,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "ET 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 50,
+    "photos": [
+      "static/masters/taipei/ET.jpeg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tp_j",
+    "name": "J",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 174,
+    "weight": 61,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "J 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 52,
+    "photos": [
+      "static/masters/taipei/J.jpeg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tp_jay",
+    "name": "Jay",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 175,
+    "weight": 73,
+    "age": 29,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "Jay 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 43,
+    "photos": [
+      "static/masters/taipei/Jay.jpg"
+    ],
+    "popularity_score": 0.0
   },
   {
     "id": "tp_kd",
@@ -734,7 +320,8 @@
     "review_count": 35,
     "photos": [
       "static/masters/taipei/KD.jpg"
-    ]
+    ],
+    "popularity_score": 0.0
   },
   {
     "id": "tp_ke",
@@ -758,7 +345,183 @@
     "review_count": 38,
     "photos": [
       "static/masters/taipei/KE.jpg"
-    ]
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tp_nick",
+    "name": "Nick",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 177,
+    "weight": 70,
+    "age": 27,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "Nick 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 52,
+    "photos": [
+      "static/masters/taipei/Nick.jpeg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tp_p",
+    "name": "P",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 178,
+    "weight": 70,
+    "age": 28,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "P 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 35,
+    "photos": [
+      "static/masters/taipei/P.jpg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tp_t",
+    "name": "T",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 178,
+    "weight": 76,
+    "age": 21,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "T 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 31,
+    "photos": [
+      "static/masters/taipei/T.jpeg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tp_wayne",
+    "name": "Wayne",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 177,
+    "weight": 68,
+    "age": 21,
+    "specialty": "體育生專精 / 陽光肌肉線條指油壓",
+    "bio": "Wayne 師傅年輕有活力，具備清晰精緻腹肌線條，手法細膩到位，熱忱親切。",
+    "tags": [
+      "體育生",
+      "陽光帥氣",
+      "腹肌線條",
+      "深層指壓"
+    ],
+    "rating": 9.9,
+    "review_count": 32,
+    "photos": [
+      "static/masters/taipei/Wayne.jpg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "ty_ae",
+    "name": "AE",
+    "region": "桃園",
+    "regions": [
+      "桃園"
+    ],
+    "height": 175,
+    "weight": 65,
+    "age": 32,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "AE 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 50,
+    "photos": [
+      "static/masters/taoyuan/AE.jpg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "ty_cr",
+    "name": "CR",
+    "region": "桃園",
+    "regions": [
+      "桃園"
+    ],
+    "height": 179,
+    "weight": 77,
+    "age": 26,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "CR 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 48,
+    "photos": [
+      "static/masters/taoyuan/CR.JPG"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "ty_pa",
+    "name": "PA",
+    "region": "桃園",
+    "regions": [
+      "桃園"
+    ],
+    "height": 168,
+    "weight": 68,
+    "age": 26,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "PA 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 32,
+    "photos": [
+      "static/masters/taoyuan/PA.jpeg"
+    ],
+    "popularity_score": 0.0
   },
   {
     "id": "ty_rn",
@@ -782,6 +545,276 @@
     "review_count": 36,
     "photos": [
       "static/masters/taoyuan/RN.jpg"
-    ]
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tc_ace",
+    "name": "ACE",
+    "region": "台中",
+    "regions": [
+      "台中"
+    ],
+    "height": 176,
+    "weight": 73,
+    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
+    "bio": "ACE 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
+    "tags": [
+      "台中推薦",
+      "精壯體魄",
+      "肌肉伸展",
+      "細心沉穩"
+    ],
+    "rating": 9.9,
+    "review_count": 45,
+    "photos": [
+      "static/masters/taichung/ACE.JPG"
+    ],
+    "popularity_score": 4.0
+  },
+  {
+    "id": "tc_lc",
+    "name": "LC",
+    "region": "台中",
+    "regions": [
+      "台中"
+    ],
+    "height": 169,
+    "weight": 65,
+    "age": 21,
+    "specialty": "台中外出專精 / 運動深層指油壓",
+    "bio": "LC 師傅具備紮實運動背景，年輕有活力、體態勻稱結實，手法剛柔並濟，擅長深層筋膜放鬆與經絡舒緩調理。",
+    "tags": [
+      "台中推薦",
+      "體育生",
+      "深層指壓",
+      "溫熱油壓"
+    ],
+    "rating": 9.9,
+    "review_count": 35,
+    "photos": [
+      "static/masters/taichung/LC.jpg"
+    ],
+    "popularity_score": 2.0
+  },
+  {
+    "id": "tc_a",
+    "name": "A",
+    "region": "台中",
+    "regions": [
+      "台中"
+    ],
+    "height": 178,
+    "weight": 83,
+    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
+    "bio": "A 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
+    "tags": [
+      "台中推薦",
+      "精壯體魄",
+      "肌肉伸展",
+      "細心沉穩"
+    ],
+    "rating": 9.9,
+    "review_count": 36,
+    "photos": [
+      "static/masters/taichung/A.jpeg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tc_ak",
+    "name": "AK",
+    "region": "台中",
+    "regions": [
+      "台中"
+    ],
+    "height": 183,
+    "weight": 80,
+    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
+    "bio": "AK 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
+    "tags": [
+      "台中推薦",
+      "精壯體魄",
+      "肌肉伸展",
+      "細心沉穩"
+    ],
+    "rating": 9.9,
+    "review_count": 51,
+    "photos": [
+      "static/masters/taichung/AK.jpeg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tc_j",
+    "name": "J (台中)",
+    "region": "台中",
+    "regions": [
+      "台中"
+    ],
+    "height": 174,
+    "weight": 61,
+    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
+    "bio": "J 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
+    "tags": [
+      "台中推薦",
+      "精壯體魄",
+      "肌肉伸展",
+      "細心沉穩"
+    ],
+    "rating": 9.9,
+    "review_count": 34,
+    "photos": [
+      "static/masters/taichung/J.jpeg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tc_l",
+    "name": "L",
+    "region": "台中",
+    "regions": [
+      "台中"
+    ],
+    "height": 185,
+    "weight": 75,
+    "age": 35,
+    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
+    "bio": "L 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
+    "tags": [
+      "台中推薦",
+      "精壯體魄",
+      "肌肉伸展",
+      "細心沉穩"
+    ],
+    "rating": 9.9,
+    "review_count": 50,
+    "photos": [
+      "static/masters/taichung/L.jpeg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tc_n",
+    "name": "N",
+    "region": "台中",
+    "regions": [
+      "台中"
+    ],
+    "height": 176,
+    "weight": 79,
+    "age": 30,
+    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
+    "bio": "N 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
+    "tags": [
+      "台中推薦",
+      "精壯體魄",
+      "肌肉伸展",
+      "細心沉穩"
+    ],
+    "rating": 9.9,
+    "review_count": 37,
+    "photos": [
+      "static/masters/taichung/N.jpeg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tc_vt",
+    "name": "VT",
+    "region": "台中",
+    "regions": [
+      "台中"
+    ],
+    "height": 176,
+    "weight": 65,
+    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
+    "bio": "VT 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
+    "tags": [
+      "台中推薦",
+      "精壯體魄",
+      "肌肉伸展",
+      "細心沉穩"
+    ],
+    "rating": 9.9,
+    "review_count": 47,
+    "photos": [
+      "static/masters/taichung/VT.JPG"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "kh_cheng",
+    "name": "Cheng",
+    "region": "高雄",
+    "regions": [
+      "高雄"
+    ],
+    "height": 180,
+    "weight": 80,
+    "specialty": "南部核心陣容 / 深沉力道指油壓",
+    "bio": "Cheng 師傅為高雄熱門指名，體格陽光精實，力道穿透感極佳，深受重力道愛好者讚譽。",
+    "tags": [
+      "高雄首選",
+      "力道深沉",
+      "專業指油壓",
+      "滿分服務"
+    ],
+    "rating": 10.0,
+    "review_count": 47,
+    "photos": [
+      "static/masters/kaohsiung/Cheng.JPG"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "kh_q",
+    "name": "Q",
+    "region": "高雄",
+    "regions": [
+      "高雄"
+    ],
+    "height": 185,
+    "weight": 78,
+    "age": 24,
+    "specialty": "南部核心陣容 / 深沉力道指油壓",
+    "bio": "Q 師傅為高雄熱門指名，體格陽光精實，力道穿透感極佳，深受重力道愛好者讚譽。",
+    "tags": [
+      "高雄首選",
+      "力道深沉",
+      "專業指油壓",
+      "滿分服務"
+    ],
+    "rating": 10.0,
+    "review_count": 50,
+    "photos": [
+      "static/masters/kaohsiung/Q.JPG"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "kh_z",
+    "name": "Z",
+    "region": "高雄",
+    "regions": [
+      "高雄"
+    ],
+    "height": 179,
+    "weight": 78,
+    "age": 32,
+    "specialty": "南部核心陣容 / 深沉力道指油壓",
+    "bio": "Z 師傅為高雄熱門指名，體格陽光精實，力道穿透感極佳，深受重力道愛好者讚譽。",
+    "tags": [
+      "高雄首選",
+      "力道深沉",
+      "專業指油壓",
+      "滿分服務"
+    ],
+    "rating": 10.0,
+    "review_count": 46,
+    "photos": [
+      "static/masters/kaohsiung/Z.JPG"
+    ],
+    "popularity_score": 0.0
   }
 ]

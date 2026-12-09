@@ -24,13 +24,46 @@ async function fetchConfig() {
   lineBotId = '@960wphcq';
 }
 
+// 依地區優先 (台北 → 桃園 → 台中 → 高雄)，同地區依受歡迎程度由高到低，再按字母 A-Z 排序
+const REGION_ORDER = { '台北': 1, '桃園': 2, '台中': 3, '高雄': 4 };
+const POPULARITY_SCORES = {
+  un: 18.5,
+  kn: 6,
+  ki: 5,
+  ace: 4,
+  allen: 3.5,
+  lt: 3,
+  wilson: 3,
+  lc: 2,
+  ra: 2,
+  ln: 2,
+};
+
+function getRegionRank(m) {
+  return REGION_ORDER[m.region] || 99;
+}
+
+function getPopularityScore(m) {
+  return POPULARITY_SCORES[(m.name || '').trim().toLowerCase()] || 0;
+}
+
+function sortMastersByRegionAndPopularity(list) {
+  return [...list].sort((a, b) => {
+    const rDiff = getRegionRank(a) - getRegionRank(b);
+    if (rDiff !== 0) return rDiff;
+    const pDiff = getPopularityScore(b) - getPopularityScore(a);
+    if (pDiff !== 0) return pDiff;
+    return (a.name || '').localeCompare(b.name || '', 'en', { sensitivity: 'base' });
+  });
+}
+
 // 2. 載入並渲染師傅清單
 async function loadMasters() {
   try {
     const res = await fetch('data/masters_profile.json?v=' + Date.now());
     const masters = await res.json();
     if (masters && Array.isArray(masters)) {
-      globalMasters = masters;
+      globalMasters = sortMastersByRegionAndPopularity(masters);
       renderMasters(globalMasters);
       populateMasterSelect(globalMasters);
     }

@@ -31,6 +31,20 @@
 
 ## 工作進度日誌（最新進度置頂）
 
+### [2026-12-09 23:18] · 官網師傅名單改為「地區優先、受歡迎程度排序」
+* **執行 Agent**：T3 Code / Antigravity
+* **本次改動內容**：
+  1. 調整 `data/masters_profile.json` 排序：維持地區優先（`台北` → `桃園` → `台中` → `高雄`），同地區內改依受歡迎程度由高至低排列（男客上榜：`UN` 18.5、`KN` 6、`KI` 5、`ACE` 4、`Allen` 3.5、`LT` 3、`Wilson` 3、`LC` 2、`RA` 2、`LN` 2；其餘依英文字母 A–Z 排序）。註：`Scott` (2) 目前未在男客官網名冊內，維持不上架。
+  2. 於 `static/js/customer.js` 加入 `sortMastersByRegionAndPopularity`，並於 `index.html` 更新腳本版本為 `customer.js?v=20261209_01`。
+* **異動檔案**：
+  - `data/masters_profile.json` (重新排序)
+  - `static/js/customer.js` (修改)
+  - `index.html` (修改)
+  - `PROGRESS.md` (更新)
+* **當前狀態與下一步待辦（Next Steps）**：
+  - 男客官網已完成「地區優先 + 受歡迎程度」排序。
+  - **待辦事項**：師傅「FR (Frank / FR)」在內部排班系統已將分區改為「高雄」，目前因尚未取得相片未在前台公開；待使用者提供照片與相關體態數據後，即可在 `data/masters_profile.json` 與前台新增上架至高雄專區。
+
 ### [2026-12-04 20:07] · 更換台北師傅「P」照片並補上年齡 28 歲
 * **執行 Agent**：T3 Code / Antigravity
 * **本次改動內容**：
