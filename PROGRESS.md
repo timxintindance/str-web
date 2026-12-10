@@ -31,6 +31,22 @@
 
 ## 工作進度日誌（最新進度置頂）
 
+### [2026-12-10 11:50] · 師傅卡片保留首圖形象照 + 升級燈箱（Lightbox）支援左右滑動切換多張照片
+* **執行 Agent**：T3 Code / Antigravity
+* **本次改動內容**：
+  1. 師傅牆卡片統一固定顯示 `photos[0]` 作為首圖形象照；若該師傅有多張照片（`photos.length > 1`），卡片右上角顯示多圖張數徽章，點擊首圖即進入全螢幕燈箱。
+  2. 升級 `index.html` 與 `static/js/customer.js` 的 `#lightbox-modal`：改為橫向可滑動輪播軌道（`.snap-carousel`），支援手機觸控左右滑動、桌機滑鼠拖曳滑動、左右切換箭頭按鈕、底部可點擊圓點指示器、頁數計數器（`1 / N`）與鍵盤 `ArrowLeft` / `ArrowRight` / `Escape` 操作（工作室環境圖與多圖師傅皆適用）。
+  3. 同步於 `static/css/style.css` 隱藏 `.snap-carousel` 跨瀏覽器捲軸，並於 `index.html` 更新快取版本 `style.css?v=20261210_01` 與 `customer.js?v=20261210_01`。
+  4. **雲端圖片現況確認**：盤點 `I:\我的雲端硬碟\後台端\男客` 全數 35 位師傅資料夾目前皆只有 **1 張**照片；多張照片功能已就緒，待後續補入額外照片（填入 `data/masters_profile.json` 的 `photos` 陣列第 2 張起）即可直接生效。
+* **異動檔案**：
+  - `index.html` (升級 `#lightbox-modal` 結構與快取版本號)
+  - `static/js/customer.js` (卡片首圖渲染 + 燈箱左右滑動/拖曳/按鍵/計數器邏輯)
+  - `static/css/style.css` (隱藏 `.snap-carousel` 跨瀏覽器捲軸)
+  - `PROGRESS.md` (更新)
+* **當前狀態與下一步待辦（Next Steps）**：
+  - 首圖保留形象照與點入燈箱左右滑動多圖功能已上線，待使用者確認男客師傅額外照片來源後即可補入 `photos` 陣列。
+  - **既有待辦事項**：師傅「FR (Frank / FR)」在內部排班系統已將分區改為「高雄」，目前因尚未取得相片未在前台公開；待使用者提供照片與相關體態數據後，即可在 `data/masters_profile.json` 與前台新增上架至高雄專區。
+
 ### [2026-12-10 10:08] · 上架兩位台北新師傅 Kenneth 與 Tree（共 35 位）
 * **執行 Agent**：T3 Code / Antigravity
 * **本次改動內容**：

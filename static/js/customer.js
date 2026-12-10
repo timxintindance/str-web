@@ -83,37 +83,21 @@ function renderMasters(masters) {
 
   filtered.forEach((m, idx) => {
     const photos = m.photos || [];
+    const coverPhoto = photos[0] || '';
     const picsJson = encodeURIComponent(JSON.stringify(photos));
-
-    let imagesHtml = '';
-    photos.forEach((pic, pIdx) => {
-      imagesHtml += `
-        <div class="relative w-full h-full flex-shrink-0 snap-center cursor-pointer bg-slate-950" onclick="openLightbox('${picsJson}', ${pIdx}, '男師傅 ${m.name}')">
-          <img src="${pic}" class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105" alt="男師傅 ${m.name}">
-        </div>
-      `;
-    });
-
-    let dotsHtml = '';
-    if (photos.length > 1) {
-      dotsHtml = `<div id="dots-${idx}" class="flex gap-1 justify-center absolute bottom-2 left-0 right-0 z-10">`;
-      photos.forEach((_, i) => {
-        dotsHtml += `<div class="dot ${i === 0 ? 'active' : ''}"></div>`;
-      });
-      dotsHtml += `</div>`;
-    }
+    const multiBadge = photos.length > 1
+      ? `<div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-2 py-0.5 rounded-full text-[10px] font-bold text-white/90 border border-white/15 flex items-center gap-1 pointer-events-none"><i class="far fa-images text-amber-400"></i> ${photos.length}</div>`
+      : '';
 
     const card = `
       <div class="glass-card glass-card-interactive flex flex-col overflow-hidden group">
-        <!-- 輪播相簿容器 -->
-        <div class="relative w-full aspect-[4/5] overflow-hidden bg-slate-950">
-          <div class="snap-carousel w-full h-full" onscroll="handleCardScroll(this, ${idx})">
-            ${imagesHtml}
-          </div>
-          <div class="absolute top-3 left-3 bg-black/60 backdrop-blur-md px-2.5 py-1 rounded-full text-[10px] font-bold text-amber-400 border border-amber-500/30">
+        <!-- 首圖形象照（點擊進入燈箱後可左右滑動看其他照片） -->
+        <div class="relative w-full aspect-[4/5] overflow-hidden bg-slate-950 cursor-pointer" onclick="openLightbox('${picsJson}', 0, '男師傅 ${m.name}')">
+          <img src="${coverPhoto}" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" alt="男師傅 ${m.name}">
+          <div class="absolute top-3 left-3 bg-black/60 backdrop-blur-md px-2.5 py-1 rounded-full text-[10px] font-bold text-amber-400 border border-amber-500/30 pointer-events-none">
             ${m.region}
           </div>
-          ${dotsHtml}
+          ${multiBadge}
         </div>
 
         <!-- 師傅資料 -->
@@ -608,30 +592,197 @@ window.closeLineRedirectModal = function() {
   document.getElementById('line-redirect-modal').classList.add('hidden');
 };
 
-// 8. 燈箱 (Lightbox)
+// 8. 燈箱 (Lightbox · 支援左右滑動切換多張照片)
 let currentLightboxPics = [];
 let currentLightboxIdx = 0;
+let lightboxSuppressBackdropClick = false;
+let lightboxTrackBound = false;
 
-window.openLightbox = function(picsJson, startIndex, altText) {
-  currentLightboxPics = JSON.parse(decodeURIComponent(picsJson));
-  currentLightboxIdx = startIndex;
-  const modal = document.getElementById('lightbox-modal');
-  const img = document.getElementById('lightbox-img');
-  const dots = document.getElementById('lightbox-dots');
+function bindLightboxTrackEvents(track) {
+  if (!track || lightboxTrackBound) return;
+  lightboxTrackBound = true;
 
-  img.src = currentLightboxPics[startIndex];
-  img.alt = altText || '';
-  dots.innerHTML = '';
-  currentLightboxPics.forEach((_, i) => {
-    dots.innerHTML += `<div class="dot ${i === startIndex ? 'active' : ''}"></div>`;
+  let isDragging = false;
+  let startX = 0;
+  let startScrollLeft = 0;
+  let lastDx = 0;
+
+  track.addEventListener('mousedown', (e) => {
+    if (e.button !== 0 || currentLightboxPics.length <= 1) return;
+    isDragging = true;
+    startX = e.clientX;
+    startScrollLeft = track.scrollLeft;
+    lastDx = 0;
+    lightboxSuppressBackdropClick = false;
+    track.style.scrollSnapType = 'none';
+    track.classList.add('cursor-grabbing');
   });
 
+  window.addEventListener('mousemove', (e) => {
+    if (!isDragging) return;
+    lastDx = e.clientX - startX;
+    if (Math.abs(lastDx) > 6) {
+      lightboxSuppressBackdropClick = true;
+    }
+    track.scrollLeft = startScrollLeft - lastDx;
+  });
+
+  const endMouseDrag = () => {
+    if (!isDragging) return;
+    isDragging = false;
+    track.style.scrollSnapType = '';
+    track.classList.remove('cursor-grabbing');
+
+    if (Math.abs(lastDx) > 45) {
+      const target = lastDx < 0
+        ? Math.min(currentLightboxPics.length - 1, currentLightboxIdx + 1)
+        : Math.max(0, currentLightboxIdx - 1);
+      goToLightboxSlide(target);
+    } else {
+      goToLightboxSlide(currentLightboxIdx);
+    }
+
+    if (lightboxSuppressBackdropClick) {
+      setTimeout(() => { lightboxSuppressBackdropClick = false; }, 60);
+    }
+  };
+
+  window.addEventListener('mouseup', endMouseDrag);
+}
+
+function updateLightboxUI(index) {
+  currentLightboxIdx = index;
+  const total = currentLightboxPics.length;
+  const counter = document.getElementById('lightbox-counter');
+  if (counter && total > 1) {
+    counter.innerText = `${index + 1} / ${total}`;
+  }
+  const dots = document.getElementById('lightbox-dots')?.children || [];
+  for (let i = 0; i < dots.length; i++) {
+    dots[i].classList.toggle('active', i === index);
+  }
+}
+
+window.openLightbox = function(picsJson, startIndex, altText) {
+  try {
+    const parsed = JSON.parse(decodeURIComponent(picsJson));
+    currentLightboxPics = Array.isArray(parsed) ? parsed.filter(Boolean) : [];
+  } catch (e) {
+    currentLightboxPics = [];
+  }
+  if (currentLightboxPics.length === 0) return;
+
+  const safeIndex = Math.max(0, Math.min(Number(startIndex) || 0, currentLightboxPics.length - 1));
+  currentLightboxIdx = safeIndex;
+
+  const modal = document.getElementById('lightbox-modal');
+  const track = document.getElementById('lightbox-track');
+  const prevBtn = document.getElementById('lightbox-prev');
+  const nextBtn = document.getElementById('lightbox-next');
+  const hint = document.getElementById('lightbox-hint');
+  const counter = document.getElementById('lightbox-counter');
+  const dots = document.getElementById('lightbox-dots');
+  const hasMultiple = currentLightboxPics.length > 1;
+
+  bindLightboxTrackEvents(track);
+
+  track.innerHTML = '';
+  track.classList.toggle('cursor-grab', hasMultiple);
+
+  currentLightboxPics.forEach((src, i) => {
+    const slide = document.createElement('div');
+    slide.className = 'w-full h-full flex-shrink-0 snap-center flex items-center justify-center px-2 sm:px-10';
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = altText ? `${altText}${hasMultiple ? ` (${i + 1}/${currentLightboxPics.length})` : ''}` : '';
+    img.draggable = false;
+    img.className = 'max-h-[78vh] max-w-full object-contain rounded-xl shadow-2xl select-none';
+    slide.appendChild(img);
+    track.appendChild(slide);
+  });
+
+  dots.innerHTML = '';
+  if (hasMultiple) {
+    currentLightboxPics.forEach((_, i) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', `第 ${i + 1} 張照片`);
+      dot.className = `dot cursor-pointer ${i === safeIndex ? 'active' : ''}`;
+      dot.onclick = (ev) => {
+        ev.stopPropagation();
+        goToLightboxSlide(i);
+      };
+      dots.appendChild(dot);
+    });
+  }
+
+  if (prevBtn) prevBtn.classList.toggle('hidden', !hasMultiple);
+  if (nextBtn) nextBtn.classList.toggle('hidden', !hasMultiple);
+  if (hint) hint.classList.toggle('hidden', !hasMultiple);
+  if (counter) counter.classList.toggle('hidden', !hasMultiple);
+
   modal.classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+
+  updateLightboxUI(safeIndex);
+
+  requestAnimationFrame(() => {
+    track.scrollTo({ left: safeIndex * track.clientWidth, behavior: 'auto' });
+  });
+};
+
+window.goToLightboxSlide = function(index) {
+  const track = document.getElementById('lightbox-track');
+  if (!track || currentLightboxPics.length === 0) return;
+  const clamped = Math.max(0, Math.min(index, currentLightboxPics.length - 1));
+  track.scrollTo({ left: clamped * track.clientWidth, behavior: 'smooth' });
+  updateLightboxUI(clamped);
+};
+
+window.navigateLightbox = function(delta) {
+  if (currentLightboxPics.length <= 1) return;
+  const total = currentLightboxPics.length;
+  const nextIdx = (currentLightboxIdx + delta + total) % total;
+  goToLightboxSlide(nextIdx);
+};
+
+window.handleLightboxScroll = function() {
+  const track = document.getElementById('lightbox-track');
+  if (!track || !track.clientWidth || currentLightboxPics.length <= 1) return;
+  const idx = Math.round(track.scrollLeft / track.clientWidth);
+  const clamped = Math.max(0, Math.min(idx, currentLightboxPics.length - 1));
+  if (clamped !== currentLightboxIdx) {
+    updateLightboxUI(clamped);
+  }
+};
+
+window.handleLightboxBackdropClick = function(event) {
+  if (lightboxSuppressBackdropClick) return;
+  if (event.target.closest('img') || event.target.closest('button')) return;
+  closeLightbox();
 };
 
 window.closeLightbox = function() {
-  document.getElementById('lightbox-modal').classList.add('hidden');
+  const modal = document.getElementById('lightbox-modal');
+  if (modal) modal.classList.add('hidden');
+  document.body.style.overflow = '';
 };
+
+document.addEventListener('keydown', (e) => {
+  const modal = document.getElementById('lightbox-modal');
+  if (!modal || modal.classList.contains('hidden')) return;
+  if (e.key === 'Escape') closeLightbox();
+  else if (e.key === 'ArrowLeft') navigateLightbox(-1);
+  else if (e.key === 'ArrowRight') navigateLightbox(1);
+});
+
+window.addEventListener('resize', () => {
+  const modal = document.getElementById('lightbox-modal');
+  const track = document.getElementById('lightbox-track');
+  if (modal && !modal.classList.contains('hidden') && track && track.clientWidth) {
+    track.scrollTo({ left: currentLightboxIdx * track.clientWidth, behavior: 'auto' });
+  }
+});
 
 // 9. 評價 Modal (WonderSpa Style)
 window.openReviewModal = async function(mName) {
