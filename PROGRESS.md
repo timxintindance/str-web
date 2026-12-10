@@ -15,9 +15,9 @@
   * 7 行標準 LINE 預約代碼自動組裝與一鍵跳轉官方 LINE。
 * `data/masters_profile.json`：全體按摩師傅資料庫。
   * 記錄師傅 ID、姓名、服務分區（`regions`）、身高、體重、年齡、專長、個人簡介、評分、標籤與相片路徑。
-  * 目前前台正式上架 **33 位師傅**（台北 18 位、桃園 4 位、台中 8 位、高雄 3 位）。
+  * 目前前台正式上架 **35 位師傅**（台北 20 位、桃園 4 位、台中 8 位、高雄 3 位）。
 * `static/masters/`：師傅個人寫真照目錄。
-  * `taipei/`：台北師傅照片（共 18 位，含 UN、Wayne、KD、KE 等）。
+  * `taipei/`：台北師傅照片（共 20 位，含 UN、Wayne、KD、KE、Kenneth、Tree 等）。
   * `taoyuan/`：桃園師傅照片（AE、CR、PA、RN 共 4 位）。
   * `taichung/`：台中師傅照片（A、ACE、AK、J、L、N、VT、LC 共 8 位）。
   * `kaohsiung/`：高雄師傅照片（Cheng、Q、Z 共 3 位）。
@@ -30,6 +30,20 @@
 ---
 
 ## 工作進度日誌（最新進度置頂）
+
+### [2026-12-10 10:08] · 上架兩位台北新師傅 Kenneth 與 Tree（共 35 位）
+* **執行 Agent**：T3 Code / Antigravity
+* **本次改動內容**：
+  1. 匯入兩位新師傅形象照至 `static/masters/taipei/Kenneth.png` 與 `static/masters/taipei/Tree.png`。
+  2. 依現有格式與「地區優先、受歡迎程度 + A–Z」排序於 `data/masters_profile.json` 新增 `tp_kenneth`（`Kenneth`，台北，173cm / 62kg / 24歲）與 `tp_tree`（`Tree`，台北，175cm / 70kg / 30歲），前台總人數更新為 35 位（台北 20、桃園 4、台中 8、高雄 3）。
+* **異動檔案**：
+  - `static/masters/taipei/Kenneth.png` (新增)
+  - `static/masters/taipei/Tree.png` (新增)
+  - `data/masters_profile.json` (修改)
+  - `PROGRESS.md` (更新)
+* **當前狀態與下一步待辦（Next Steps）**：
+  - `Kenneth` 與 `Tree` 已上架並維持其他頁面與版面不變。
+  - **待辦事項**：師傅「FR (Frank / FR)」在內部排班系統已將分區改為「高雄」，目前因尚未取得相片未在前台公開；待使用者提供照片與相關體態數據後，即可在 `data/masters_profile.json` 與前台新增上架至高雄專區。
 
 ### [2026-12-09 23:18] · 官網師傅名單改為「地區優先、受歡迎程度排序」
 * **執行 Agent**：T3 Code / Antigravity

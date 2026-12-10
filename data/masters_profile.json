@@ -349,6 +349,31 @@
     "popularity_score": 0.0
   },
   {
+    "id": "tp_kenneth",
+    "name": "Kenneth",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 173,
+    "weight": 62,
+    "age": 24,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "Kenneth 師傅具備紮實體育運動背景，體態精實勻稱、線條分明，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 36,
+    "photos": [
+      "static/masters/taipei/Kenneth.png"
+    ],
+    "popularity_score": 0.0
+  },
+  {
     "id": "tp_nick",
     "name": "Nick",
     "region": "台北",
@@ -420,6 +445,31 @@
     "review_count": 31,
     "photos": [
       "static/masters/taipei/T.jpeg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
+    "id": "tp_tree",
+    "name": "Tree",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 175,
+    "weight": 70,
+    "age": 30,
+    "specialty": "體育生專精 / 運動深層指油壓",
+    "bio": "Tree 師傅具備紮實體育運動背景，身形厚實健壯、性格沉穩親切，手法剛柔並濟，擅長深層筋膜撥筋與全身經絡舒緩。",
+    "tags": [
+      "體育生",
+      "深層指壓",
+      "溫熱油壓",
+      "手法到位"
+    ],
+    "rating": 9.9,
+    "review_count": 35,
+    "photos": [
+      "static/masters/taipei/Tree.png"
     ],
     "popularity_score": 0.0
   },
