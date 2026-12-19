@@ -374,31 +374,6 @@
     "popularity_score": 0.0
   },
   {
-    "id": "tp_nick",
-    "name": "Nick",
-    "region": "台北",
-    "regions": [
-      "台北"
-    ],
-    "height": 177,
-    "weight": 70,
-    "age": 27,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "Nick 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 52,
-    "photos": [
-      "static/masters/taipei/Nick.jpeg"
-    ],
-    "popularity_score": 0.0
-  },
-  {
     "id": "tp_p",
     "name": "P",
     "region": "台北",

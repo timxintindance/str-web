@@ -15,9 +15,9 @@
   * 7 行標準 LINE 預約代碼自動組裝與一鍵跳轉官方 LINE。
 * `data/masters_profile.json`：全體按摩師傅資料庫。
   * 記錄師傅 ID、姓名、服務分區（`regions`）、身高、體重、年齡、專長、個人簡介、評分、標籤與相片路徑。
-  * 目前前台正式上架 **35 位師傅**（台北 20 位、桃園 4 位、台中 8 位、高雄 3 位）。
+  * 目前前台正式上架 **34 位師傅**（台北 19 位、桃園 4 位、台中 8 位、高雄 3 位）。
 * `static/masters/`：師傅個人寫真照目錄。
-  * `taipei/`：台北師傅照片（共 20 位，含 UN、Wayne、KD、KE、Kenneth、Tree 等）。
+  * `taipei/`：台北師傅照片（共 19 位，含 UN、Wayne、KD、KE、Kenneth、Tree 等）。
   * `taoyuan/`：桃園師傅照片（AE、CR、PA、RN 共 4 位）。
   * `taichung/`：台中師傅照片（A、ACE、AK、J、L、N、VT、LC 共 8 位）。
   * `kaohsiung/`：高雄師傅照片（Cheng、Q、Z 共 3 位）。
@@ -30,6 +30,22 @@
 ---
 
 ## 工作進度日誌（最新進度置頂）
+
+### [2026-12-19 16:35] · 下架台北師傅 Nick（前台共 34 位）
+* **執行 Agent**：T3 Code / Antigravity
+* **本次改動內容**：
+  1. 自 `data/masters_profile.json` 移除台北師傅 `Nick`（`tp_nick`）。
+  2. 刪除師傅相片 `static/masters/taipei/Nick.jpeg`。
+  3. 驗證 JSON 格式與全站相片路徑無誤，前台總人數更新為 34 位（台北 19、桃園 4、台中 8、高雄 3）。
+* **異動檔案**：
+  - `data/masters_profile.json` (修改)
+  - `static/masters/taipei/Nick.jpeg` (刪除)
+  - `PROGRESS.md` (更新)
+* **當前狀態與下一步待辦（Next Steps）**：
+  - 台北師傅 `Nick` 已自前台下架並移除對應照片。
+  - **既有待辦事項**：
+    - 未來待使用者更新 `I:\我的雲端硬碟\師傅圖片名單 網站用已挑選\男客` 後，再通知同步多圖至 `photos` 陣列。
+    - 師傅「FR (Frank / FR)」在內部排班系統已將分區改為「高雄」，目前因尚未取得相片未在前台公開；待使用者提供照片與相關體態數據後，即可在 `data/masters_profile.json` 與前台新增上架至高雄專區。
 
 ### [2026-12-10 11:50] · 師傅卡片保留首圖形象照 + 升級燈箱（Lightbox）支援左右滑動切換多張照片
 * **執行 Agent**：T3 Code / Antigravity
