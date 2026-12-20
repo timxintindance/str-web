@@ -745,30 +745,6 @@
     "popularity_score": 0.0
   },
   {
-    "id": "tc_vt",
-    "name": "VT",
-    "region": "台中",
-    "regions": [
-      "台中"
-    ],
-    "height": 176,
-    "weight": 65,
-    "specialty": "台中駐點王牌 / 大肌群伸展與精油調理",
-    "bio": "VT 師傅為台中人氣常客指名師傅，手掌溫暖有力，對全身疲勞酸痛點掌握極為敏銳。",
-    "tags": [
-      "台中推薦",
-      "精壯體魄",
-      "肌肉伸展",
-      "細心沉穩"
-    ],
-    "rating": 9.9,
-    "review_count": 47,
-    "photos": [
-      "static/masters/taichung/VT.JPG"
-    ],
-    "popularity_score": 0.0
-  },
-  {
     "id": "kh_cheng",
     "name": "Cheng",
     "region": "高雄",
