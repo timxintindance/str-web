@@ -15,11 +15,11 @@
   * 7 行標準 LINE 預約代碼自動組裝與一鍵跳轉官方 LINE。
 * `data/masters_profile.json`：全體按摩師傅資料庫。
   * 記錄師傅 ID、姓名、服務分區（`regions`）、身高、體重、年齡、專長、個人簡介、評分、標籤與相片路徑。
-  * 目前前台正式上架 **33 位師傅**（台北 19 位、桃園 4 位、台中 7 位、高雄 3 位）。
+  * 目前前台正式上架 **34 位師傅**（台北 19 位、桃園 4 位、台中 8 位、高雄 3 位）。
 * `static/masters/`：師傅個人寫真照目錄。
   * `taipei/`：台北師傅照片（共 19 位，含 UN、Wayne、KD、KE、Kenneth、Tree 等）。
   * `taoyuan/`：桃園師傅照片（AE、CR、PA、RN 共 4 位）。
-  * `taichung/`：台中師傅照片（A、ACE、AK、J、L、N、LC 共 7 位）。
+  * `taichung/`：台中師傅照片（A、ACE、AK、J、L、N、LC、Sun 共 8 位）。
   * `kaohsiung/`：高雄師傅照片（Cheng、Q、Z 共 3 位）。
 * `static/environment/`：西門旗艦會館環境實景寫真（`env1.jpg` ~ `env4.jpg`）。
 * `CNAME`：網域綁定設定檔（指向 `str.ohbaspa.com.tw`）。
@@ -30,6 +30,22 @@
 ---
 
 ## 工作進度日誌（最新進度置頂）
+
+### [2026-12-22 02:53] · 上架台中新師傅 Sun（前台共 34 位）
+* **執行 Agent**：T3 Code / Antigravity
+* **本次改動內容**：
+  1. 匯入台中新師傅 `Sun` 形象照至 `static/masters/taichung/Sun.jpg`。
+  2. 依「地區優先、受歡迎程度 + A–Z」排序於 `data/masters_profile.json` 新增 `tc_sun`（`Sun`，台中，180cm / 60kg / 28歲）。
+  3. 驗證 JSON 格式與全站相片路徑無誤，前台總人數更新為 34 位（台北 19、桃園 4、台中 8、高雄 3）。
+* **異動檔案**：
+  - `static/masters/taichung/Sun.jpg` (新增)
+  - `data/masters_profile.json` (修改)
+  - `PROGRESS.md` (更新)
+* **當前狀態與下一步待辦（Next Steps）**：
+  - 台中師傅 `Sun` 已上架前台。
+  - **既有待辦事項**：
+    - 未來待使用者更新 `I:\我的雲端硬碟\師傅圖片名單 網站用已挑選\男客` 後，再通知同步多圖至 `photos` 陣列。
+    - 師傅「FR (Frank / FR)」在內部排班系統已將分區改為「高雄」，目前因尚未取得相片未在前台公開；待使用者提供照片與相關體態數據後，即可在 `data/masters_profile.json` 與前台新增上架至高雄專區。
 
 ### [2026-12-20 21:10] · 移除台中師傅 VT（前台共 33 位）
 * **執行 Agent**：T3 Code / Antigravity
