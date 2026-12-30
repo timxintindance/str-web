@@ -399,6 +399,31 @@
     "popularity_score": 0.0
   },
   {
+    "id": "tp_rl",
+    "name": "RL",
+    "region": "台北",
+    "regions": [
+      "台北"
+    ],
+    "height": 185,
+    "weight": 87,
+    "age": 35,
+    "specialty": "體育生專精 / 壯碩精壯指油壓",
+    "bio": "RL 師傅身形高大健壯、腹肌線條分明，手法沉穩有力且剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
+    "tags": [
+      "體育生",
+      "壯碩身材",
+      "深層指壓",
+      "溫熱油壓"
+    ],
+    "rating": 9.9,
+    "review_count": 33,
+    "photos": [
+      "static/masters/taipei/RL.jpg"
+    ],
+    "popularity_score": 0.0
+  },
+  {
     "id": "tp_t",
     "name": "T",
     "region": "台北",
