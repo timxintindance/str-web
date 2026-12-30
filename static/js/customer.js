@@ -10,7 +10,6 @@ let lineBotId = '@960wphcq';
 // 價格定義
 const BASE_PRICE = 2800; // 100min
 const ADDON_TIME_PRICE = 600; // +30min
-let studioFee = 0; // 外出服務預設，不含西門工作室清潔費
 
 document.addEventListener('DOMContentLoaded', async () => {
   await fetchConfig();
@@ -182,21 +181,10 @@ function onMasterSelected() {
   updateSummary();
 }
 
-// 地點切換
+// 地點切換（全區皆為外出到府服務）
 window.onLocationChange = function() {
-  const locRadios = document.getElementsByName('location-type');
-  let chosen = '外出到府';
-  for (let r of locRadios) {
-    if (r.checked) chosen = r.value;
-  }
   const customBox = document.getElementById('custom-address-box');
-  if (chosen === '外出到府') {
-    studioFee = 0;
-    if (customBox) customBox.classList.remove('hidden');
-  } else if (chosen === '西門工作室') {
-    studioFee = 400;
-    if (customBox) customBox.classList.add('hidden');
-  }
+  if (customBox) customBox.classList.remove('hidden');
   calculatePrice();
   buildPreviewText();
 };
@@ -206,10 +194,10 @@ function timeToMinutes(t) {
   return h * 60 + m;
 }
 
-// 計算總價 (含工作室清潔費、加時與 23:00~06:00 深夜加成)
+// 計算總價 (含加時與 23:00~06:00 深夜加成)
 window.calculatePrice = function() {
   const addonChecked = document.getElementById('addon-time')?.checked || false;
-  let total = BASE_PRICE + studioFee + (addonChecked ? ADDON_TIME_PRICE : 0);
+  let total = BASE_PRICE + (addonChecked ? ADDON_TIME_PRICE : 0);
   
   let isMidnight = false;
   if (selectedTime) {
@@ -456,18 +444,8 @@ function buildPreviewText() {
   const notes = (document.getElementById('cust-notes')?.value || '').trim() || '無';
   const custName = (document.getElementById('cust-name')?.value || '').trim();
 
-  let locationText = '外出服務 (待專人確認地址)';
-  let locType = '外出到府';
-  const locRadios = document.getElementsByName('location-type');
-  for (let r of locRadios) {
-    if (r.checked) locType = r.value;
-  }
-  if (locType === '外出到府') {
-    const customAddr = document.getElementById('custom-address-input')?.value.trim();
-    locationText = customAddr ? `外出服務 (${customAddr})` : '外出服務 (待專人確認地址)';
-  } else {
-    locationText = '台北西門工作室';
-  }
+  const customAddr = document.getElementById('custom-address-input')?.value.trim();
+  const locationText = customAddr ? `外出服務 (${customAddr})` : '外出服務 (待專人確認地址)';
 
   const durationNote = duration > 100 ? ` (${duration}min)` : '';
   const noteContent = custName ? `${custName} / ${notes}` : notes;
@@ -551,18 +529,8 @@ window.submitBookingToLine = function(event) {
   const notes = (document.getElementById('cust-notes')?.value || '').trim();
   const custName = (document.getElementById('cust-name')?.value || '').trim();
 
-  let locationText = '外出服務';
-  const locRadios = document.getElementsByName('location-type');
-  for (let r of locRadios) {
-    if (r.checked) {
-      if (r.value === '外出到府') {
-        const addr = document.getElementById('custom-address-input')?.value.trim();
-        locationText = addr ? `外出服務 (${addr})` : '外出服務';
-      } else if (r.value === '西門工作室') {
-        locationText = '台北西門工作室';
-      }
-    }
-  }
+  const addr = document.getElementById('custom-address-input')?.value.trim();
+  const locationText = addr ? `外出服務 (${addr})` : '外出服務';
 
   // A. 剪貼簿複製並顯示提示
   copyPreviewText();
