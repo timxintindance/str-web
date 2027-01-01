@@ -424,31 +424,6 @@
     "popularity_score": 0.0
   },
   {
-    "id": "tp_t",
-    "name": "T",
-    "region": "台北",
-    "regions": [
-      "台北"
-    ],
-    "height": 178,
-    "weight": 76,
-    "age": 21,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "T 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 31,
-    "photos": [
-      "static/masters/taipei/T.jpeg"
-    ],
-    "popularity_score": 0.0
-  },
-  {
     "id": "tp_tree",
     "name": "Tree",
     "region": "台北",
@@ -520,31 +495,6 @@
     "review_count": 50,
     "photos": [
       "static/masters/taoyuan/AE.jpg"
-    ],
-    "popularity_score": 0.0
-  },
-  {
-    "id": "ty_cr",
-    "name": "CR",
-    "region": "桃園",
-    "regions": [
-      "桃園"
-    ],
-    "height": 179,
-    "weight": 77,
-    "age": 26,
-    "specialty": "體育生專精 / 運動深層指油壓",
-    "bio": "CR 師傅具備紮實體育運動背景，體態勻稱結實，手法剛柔並濟，擅長深層筋膜撥筋與經絡穴位放鬆。",
-    "tags": [
-      "體育生",
-      "深層指壓",
-      "溫熱油壓",
-      "手法到位"
-    ],
-    "rating": 9.9,
-    "review_count": 48,
-    "photos": [
-      "static/masters/taoyuan/CR.JPG"
     ],
     "popularity_score": 0.0
   },
